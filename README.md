@@ -1,70 +1,78 @@
-[![Build Status](https://travis-ci.org/Automattic/_s.svg?branch=master)](https://travis-ci.org/Automattic/_s)
+# 🌐 Custom WordPress Portfolio Website 
 
-_s
-===
+![Status](https://img.shields.io/badge/Status-Work_in_Progress-orange)
+![WordPress](https://img.shields.io/badge/CMS-WordPress-blue?logo=wordpress)
 
-Hi. I'm a starter theme called `_s`, or `underscores`, if you like. I'm a theme meant for hacking so don't use me as a Parent Theme. Instead try turning me into the next, most awesome, WordPress theme out there. That's what I'm here for.
+ეს არის ჩემი პერსონალური პორტფოლიო ვებსაიტი, რომელიც შექმნილია ინდივიდუალური დიზაინითა და ფუნქციონალით (Custom Theme/Development). პროექტი ამჟამად იმყოფება **აქტიური დამუშავების პროცესში (Work in Progress)**.
 
-My ultra-minimal CSS might make me look like theme tartare but that means less stuff to get in your way when you're designing your awesome theme. Here are some of the other more interesting things you'll find here:
+საიტის მთავარი მიზანია ჩემი ნამუშევრების, უნარებისა და ტექნიკური სტეკის ეფექტური პრეზენტაცია.
 
-* A modern workflow with a pre-made command-line interface to turn your project into a more pleasant experience.
-* A just right amount of lean, well-commented, modern, HTML5 templates.
-* A custom header implementation in `inc/custom-header.php`. Just add the code snippet found in the comments of `inc/custom-header.php` to your `header.php` template.
-* Custom template tags in `inc/template-tags.php` that keep your templates clean and neat and prevent code duplication.
-* Some small tweaks in `inc/template-functions.php` that can improve your theming experience.
-* A script at `js/navigation.js` that makes your menu a toggled dropdown on small screens (like your phone), ready for CSS artistry. It's enqueued in `functions.php`.
-* 2 sample layouts in `sass/layouts/` made using CSS Grid for a sidebar on either side of your content. Just uncomment the layout of your choice in `sass/style.scss`.
-Note: `.no-sidebar` styles are automatically loaded.
-* Smartly organized starter CSS in `style.css` that will help you to quickly get your design off the ground.
-* Full support for `WooCommerce plugin` integration with hooks in `inc/woocommerce.php`, styling override woocommerce.css with product gallery features (zoom, swipe, lightbox) enabled.
-* Licensed under GPLv2 or later. :) Use it to make something cool.
+---
 
-Installation
----------------
+## ✨ ძირითადი ფუნქციონალი (Features)
 
-### Requirements
+*   **🎛️ სრული მართვა ადმინ პანელიდან:** საიტის თითოეული სექცია, ტექსტი, სურათი და პარამეტრი დინამიურია და სრულად კონტროლდება WordPress Admin Panel-იდან.
+*   **🌐 ორენოვანი მხარდაჭერა (Multilingual):** ვებსაიტი სრულად ადაპტირებულია ორ ენაზე, რაც უზრუნველყოფს მარტივ ნავიგაციასა და ხელმისაწვდომობას სხვადასხვა აუდიტორიისთვის.
+*   **📱 ადაპტური დიზაინი (Responsive Design):** საიტი იდეალურად ერგება ნებისმიერი ზომის ეკრანს — სმარტფონებს, ტაბლეტებსა და მონიტორებს.
 
-`_s` requires the following dependencies:
+---
 
-- [Node.js](https://nodejs.org/)
-- [Composer](https://getcomposer.org/)
+## 🛠️ ტექნოლოგიური სტეკი (Built With)
 
-### Quick Start
+პროექტის შექმნისას გამოყენებულია შემდეგი ტექნოლოგიები:
 
-Clone or download this repository, change its name to something else (like, say, `megatherium-is-awesome`), and then you'll need to do a six-step find and replace on the name in all the templates.
+*   **PHP:** ბექენდ ლოგიკის, შაბლონების დინამიზაციისა და WordPress-ის ბირთვთან ინტეგრაციისთვის.
+*   **JavaScript (ES6+):** ინტერაქტიული ელემენტების, მომხმარებლის გამოცდილების (UX) გაუმჯობესებისა და დინამიური მანიპულაციებისთვის.
+*   **HTML5:** ვებსაიტის სემანტიკურად სწორი და სუფთა სტრუქტურის ასაგებად.
+*   **CSS3:** თანამედროვე, სუფთა და პროფესიონალური ვიზუალური სტილისთვის.
 
-1. Search for `'_s'` (inside single quotations) to capture the text domain and replace with: `'megatherium-is-awesome'`.
-2. Search for `_s_` to capture all the functions names and replace with: `megatherium_is_awesome_`.
-3. Search for `Text Domain: _s` in `style.css` and replace with: `Text Domain: megatherium-is-awesome`.
-4. Search for <code>&nbsp;_s</code> (with a space before it) to capture DocBlocks and replace with: <code>&nbsp;Megatherium_is_Awesome</code>.
-5. Search for `_s-` to capture prefixed handles and replace with: `megatherium-is-awesome-`.
-6. Search for `_S_` (in uppercase) to capture constants and replace with: `MEGATHERIUM_IS_AWESOME_`.
+---
 
-Then, update the stylesheet header in `style.css`, the links in `footer.php` with your own information and rename `_s.pot` from `languages` folder to use the theme's slug. Next, update or delete this readme.
+## 🚀 როგორ გავუშვათ პროექტი ლოკალურად (Setup)
 
-### Setup
+1.  ჩამოტვირთეთ (Clone) რეპოზიტორი თქვენს ლოკალურ სერვერზე (მაგ. XAMPP, Local WP, ან MAMP):
+    ```bash
+    git clone [https://github.com/შენი-იუზერნეიმი/შენი-რეპოზიტორიის-სახელი.git](https://github.com/შენი-იუზერნეიმი/შენი-რეპოზიტორიის-სახელი.git)
 
-To start using all the tools that come with `_s`  you need to install the necessary Node.js and Composer dependencies :
 
-```sh
-$ composer install
-$ npm install
-```
 
-### Available CLI commands
 
-`_s` comes packed with CLI commands tailored for WordPress theme development :
 
-- `composer lint:wpcs` : checks all PHP files against [PHP Coding Standards](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/php/).
-- `composer lint:php` : checks all PHP files for syntax errors.
-- `composer make-pot` : generates a .pot file in the `languages/` directory.
-- `npm run compile:css` : compiles SASS files to css.
-- `npm run compile:rtl` : generates an RTL stylesheet.
-- `npm run watch` : watches all SASS files and recompiles them to css when they change.
-- `npm run lint:scss` : checks all SASS files against [CSS Coding Standards](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/css/).
-- `npm run lint:js` : checks all JavaScript files against [JavaScript Coding Standards](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/javascript/).
-- `npm run bundle` : generates a .zip archive for distribution, excluding development and system files.
+# 🌐 Custom WordPress Portfolio Website 
 
-Now you're ready to go! The next step is easy to say, but harder to do: make an awesome WordPress theme. :)
+![Status](https://img.shields.io/badge/Status-Work_in_Progress-orange)
+![WordPress](https://img.shields.io/badge/CMS-WordPress-blue?logo=wordpress)
 
-Good luck!
+This is my personal portfolio website, developed with a custom design and tailored functionality (Custom Theme Development). The project is currently a **Work in Progress (WIP)**.
+
+The primary goal of this website is to effectively showcase my projects, professional skills, and technical stack.
+
+---
+
+## ✨ Features
+
+*   **🎛️ Fully Manageable via Admin Panel:** Every section, text, image, and setting on the site is completely dynamic and controlled directly through the WordPress Admin Dashboard.
+*   **🌐 Multilingual Support:** The website is fully adapted to support two languages, ensuring seamless navigation and accessibility for a wider audience.
+*   **📱 Responsive Design:** Completely optimized to provide a flawless user experience across all devices — smartphones, tablets, and desktops.
+
+---
+
+## 🛠️ Built With
+
+The following technologies were used to develop this project:
+
+*   **PHP:** Used for backend logic, template dynamization, and seamless integration with the WordPress core API.
+*   **JavaScript (ES6+):** Implemented for interactive elements, dynamic DOM manipulation, and enhancing user experience (UX).
+*   **HTML5:** Structured using clean, semantic, and SEO-friendly markup.
+*   **CSS3:** Crafted for modern, clean, and professional visual styling.
+
+---
+
+## 🚀 Local Setup
+
+1.  Clone the repository to your local development environment (e.g., Local WP, XAMPP, or MAMP):
+    ```bash
+    git clone [https://github.com/your-username/your-repository-name.git](https://github.com/your-username/your-repository-name.git)
+
+
+
